@@ -1,0 +1,39 @@
+/* Signup.css */
+
+.containersignup {
+  max-width: 450px;
+  background-color: #fff;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  margin-left: 500px;
+}
+
+h2 {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.form-label {
+  font-weight: 500;
+  color: #34495e;
+}
+
+.form-control {
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.btn-success {
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.text-center a {
+  text-decoration: none;
+  color: #28a745;
+}
+
+.text-center a:hover {
+  text-decoration: underline;
+}

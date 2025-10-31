@@ -1,0 +1,142 @@
+/* === Container Tweaks === */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* === Section Styling === */
+.cards-section {
+  background: linear-gradient(135deg, #7faaeb,#e0a1e1, #eeae95);
+  padding: 60px 0;
+  border-radius: 20px;
+}
+
+/* === Card General Styling === */
+.card {
+  border-radius: 18px;
+  overflow: hidden;
+  background: #fff;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* === Hover Effects === */
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 15px 40px rgba(255, 127, 80, 0.3);
+}
+
+/* === Image Overlay & Animation === */
+.card-img-top {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.5s ease, filter 0.4s ease;
+  border-bottom: 4px solid transparent;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.07);
+  filter: brightness(0.9);
+  border-bottom: 4px solid #ff7f50;
+}
+
+/* === Card Body === */
+.card-body {
+  padding: 1.5rem;
+  text-align: center;
+  background: #fff;
+  position: relative;
+  z-index: 2;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+  color: #222;
+  transition: color 0.3s ease;
+}
+
+.card-text {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 1.2rem;
+  line-height: 1.5;
+}
+
+.card:hover .card-title {
+  color: #ff7f50;
+}
+
+/* === Button Styling === */
+.btn-outline-primary {
+  border-radius: 50px;
+  padding: 0.6rem 1.6rem;
+  border: 2px solid #ff7f50;
+  color: #ff7f50;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+  background: linear-gradient(90deg, #ff7f50, #ff9966);
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(255, 127, 80, 0.4);
+}
+
+/* === Animated Glow Around Card on Hover === */
+.card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 50% 0%, rgba(255, 127, 80, 0.15), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  z-index: 1;
+}
+
+.card:hover::after {
+  opacity: 1;
+}
+
+/* === Subtle Floating Animation for All Cards === */
+.card {
+  animation: floatUp 0.8s ease forwards;
+  opacity: 0;
+}
+
+@keyframes floatUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === Responsive Tweaks === */
+@media (max-width: 992px) {
+  .card-img-top {
+    height: 220px;
+  }
+
+  .card-title {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .card-img-top {
+    height: 200px;
+  }
+}

@@ -1,0 +1,130 @@
+/* ===== Modern Font & Background ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.categories-section {
+  padding: 70px 0;
+  background: linear-gradient(135deg, #7abfe7, #ebb4d7, #e7ca90);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== Heading Style ===== */
+.categories-section h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 60px;
+  color: #2b2d42;
+  letter-spacing: 1px;
+  position: relative;
+}
+
+.categories-section h2::after {
+  content: '';
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #007bff, #5c7aff, #00c4ff);
+  display: block;
+  margin: 15px auto 0;
+  border-radius: 2px;
+}
+
+/* ===== Category Item Layout ===== */
+.category-item {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  margin-bottom: 80px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 20px;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+}
+
+.category-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 35px rgba(0,0,0,0.1);
+}
+
+.category-item.reverse {
+  flex-direction: row-reverse;
+}
+
+/* ===== Image Styling ===== */
+.category-image img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+.category-image img:hover {
+  transform: scale(1.06);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* ===== Text Content ===== */
+.category-info {
+  flex: 1;
+  text-align: left;
+}
+
+.category-info h3 {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 15px;
+  background: linear-gradient(90deg, #007bff, #00c4ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.category-info p {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* ===== Button Design ===== */
+.category-info .btn {
+  background: linear-gradient(90deg, #007bff, #00c4ff);
+  border: none;
+  color: #fff;
+  padding: 12px 28px;
+  font-size: 1rem;
+  border-radius: 30px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3);
+}
+
+.category-info .btn:hover {
+  background: linear-gradient(90deg, #00c4ff, #007bff);
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(0, 123, 255, 0.4);
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 992px) {
+  .category-item {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  .category-image img {
+    max-width: 90%;
+  }
+
+  .category-info h3 {
+    font-size: 1.8rem;
+  }
+
+  .category-info p {
+    font-size: 1rem;
+  }
+}
